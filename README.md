@@ -23,21 +23,22 @@ python src/linear_diagonal_suite.py       # Fig. 1
 python src/nonneg_tail_graft.py           # Fig. 2
 python src/linear_frontier.py             # Figs. 3, 4 & Appendix step-decay figure
 python src/linear_attention_full_matrix.py && SECTIONS=1 python src/stability_diagnostics.py  # Table 1
-python src/digits_regression.py           # Table 7
+python src/digits_regression.py           # Table 8
 
 # Nonlinear softmax Transformers
 python src/softmax_regression.py          # Fig. 5
-python src/softmax_context_depth.py       # Table 4
-python src/softmax_prelude_coda.py        # Table 8
+python src/softmax_variance_decomp.py     # Table 2 & Table 5
+python src/softmax_context_depth.py       # Tail-gradient-floor ablations
+python src/softmax_prelude_coda.py        # Table 9
 
 # Real-data 4-way ICL (CIFAR-100, Fashion-MNIST, 20 Newsgroups)
 python src/icl_classification.py && python src/icl_cifar_random_depth.py                      # Fig. 6
-python src/icl_deep_loop_curriculum.py && SECTIONS=4 python src/stability_diagnostics.py      # Table 3
-python src/adaptive_stopping_baselines.py # Table 5
+python src/icl_deep_loop_curriculum.py && SECTIONS=4 python src/stability_diagnostics.py      # Table 4
+python src/adaptive_stopping_baselines.py # Table 6
 
 # Open-weight looped LLM probe (ByteDance/Ouro-1.4B)
-python src/ouro_probe.py                  # Table 2
-python src/ouro_context_sweep.py          # Table 6
+python src/ouro_probe.py                  # Table 3
+python src/ouro_context_sweep.py          # Table 7
 
 # Render all paper figures (PDF/PNG) into FIG_DIR
 python scripts/make_figures.py
