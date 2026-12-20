@@ -1,7 +1,7 @@
-torch
-torchvision
-numpy
-scikit-learn
-matplotlib
-transformers
-datasets
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+transformers>=4.46
+datasets>=2.20

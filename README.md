@@ -4,6 +4,8 @@ Official code for *When Looping Breaks Benign Overfitting: Spectral Sharpening a
 
 Short multi-loop training prunes the spectral tail of the learned preconditioner, breaking benign overfitting so extra test-time loops degrade generalization even when hidden states remain bounded.
 
+![Spectral sharpening and statistical overthinking](assets/overview.png)
+
 ## Setup
 
 ```bash
@@ -11,7 +13,7 @@ pip install -r requirements.txt
 python src/prepare_data.py
 ```
 
-Linear experiments run on CPU; softmax, real-data ICL, and Ouro-1.4B experiments use CUDA when available. Optional environment variables: `RESULTS_DIR` (`./results`), `DATA_DIR` (`./data`), `FIG_DIR` (`./figures_out`), and standard `HF_HOME` for Hugging Face downloads.
+Tested with Python 3.11 and PyTorch 2.5–2.6. Linear scripts run on CPU (~2–5 min each); softmax and real-data ICL scripts use one GPU (~10–25 min each on an A100); `ouro_*.py` requires one GPU with >=16 GB VRAM and downloads `ByteDance/Ouro-1.4B` (`trust_remote_code=True`) and AG News via Hugging Face. Optional environment variables: `RESULTS_DIR` (`./results`), `DATA_DIR` (`./data`), `FIG_DIR` (`./figures_out`), and `HF_HOME`.
 
 ## Reproducing the Paper
 
