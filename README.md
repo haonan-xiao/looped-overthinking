@@ -53,11 +53,14 @@ On Windows PowerShell, set `SECTIONS` with `$env:SECTIONS="1"; python src/stabil
 ## Citation
 
 ```bibtex
-@article{xiao2026looping,
-  title   = {When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers},
-  author  = {Xiao, Haonan and Li, Chunlin},
-  journal = {arXiv preprint arXiv:2612.33405},
-  year    = {2026}
+@misc{xiao2026loopingbreaksbenignoverfitting,
+  title         = {When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers},
+  author        = {Haonan Xiao and Chunlin Li},
+  year          = {2026},
+  eprint        = {2612.33405},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ML},
+  url           = {https://arxiv.org/abs/2612.33405}
 }
 ```
 
