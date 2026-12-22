@@ -1,6 +1,8 @@
 # When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers
 
-Official code for *When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers*.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.33405-b31b1b.svg)](https://arxiv.org/abs/2612.33405)
+
+Official code for [When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers](https://arxiv.org/abs/2612.33405) (Haonan Xiao, Chunlin Li).
 
 Short multi-loop training prunes the spectral tail of the learned preconditioner, breaking benign overfitting so extra test-time loops degrade generalization even when hidden states remain bounded.
 
@@ -54,6 +56,7 @@ On Windows PowerShell, set `SECTIONS` with `$env:SECTIONS="1"; python src/stabil
 @article{xiao2026looping,
   title   = {When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers},
   author  = {Xiao, Haonan and Li, Chunlin},
+  journal = {arXiv preprint arXiv:2612.33405},
   year    = {2026}
 }
 ```
